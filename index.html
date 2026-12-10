@@ -237,6 +237,15 @@ h3{font-size:22px}
 .btn small{font-size:10.5px;letter-spacing:.3px;margin-top:5px;white-space:nowrap}
 .sticky .btn{display:inline-block;font-size:14px;padding:11px 16px}
 }
+/* botões seguir / grupo */
+.segue{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.segue.center-s{justify-content:center}
+.seg{display:inline-flex;align-items:center;gap:9px;font:700 14px Montserrat,sans-serif;text-decoration:none;border-radius:40px;padding:11px 18px 11px 14px;color:#fff}
+.seg svg{width:20px;height:20px;flex:none}
+.seg.ig{background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)}
+.seg.wa{background:#25D366;color:#073B1E}
+#comprar{scroll-margin-top:24px}
+@media(max-width:600px){.segue{flex-direction:column;align-items:stretch}.seg{justify-content:center}}
 </style>
 </head>
 <body>
@@ -250,7 +259,7 @@ h3{font-size:22px}
       <div class="kick">Para pastores, líderes, discipuladores e professores</div>
       <h1>A sua igreja está formando discípulos… <span>ou só contando conversões?</span></h1>
       <p class="sub">O curso <b>Discipulado</b> entrega o caminho pronto para você conduzir o novo convertido do primeiro passo até a firmeza na fé: <b>13 lições em sequência</b>, videoaulas, <b>guia do professor e slides de cada aula</b>.</p>
-      <a class="btn cta" href="#oferta">Quero formar discípulos<small>Acesso imediato · Garantia de 7 dias</small></a>
+      <a class="btn cta" href="#comprar">Quero formar discípulos<small>Acesso imediato · Garantia de 7 dias</small></a>
       <div class="chips"><span>13 lições</span><span>Guia do Professor</span><span>Slides prontos</span><span>Videoaulas</span><span>Uso na igreja</span></div>
     </div>
     <div>
@@ -310,7 +319,7 @@ h3{font-size:22px}
       <div class="item"><img src="img/aula08.jpg" alt="Uso na igreja"><div><span class="tag">IGREJA</span><h3>Autorização para usar na igreja</h3><p>Ensine o conteúdo e projete os slides na sua igreja, classe ou célula.</p></div></div>
       <div class="item"><img src="img/certificado.jpg" alt="Certificado"><div><span class="tag">CONCLUSÃO</span><h3>Certificado</h3><p>Certificado de conclusão do curso, com validação por QR Code.</p></div></div>
     </div>
-    <div class="center" style="margin-top:44px"><a class="btn cta" href="#oferta">Quero o material completo</a></div>
+    <div class="center" style="margin-top:44px"><a class="btn cta" href="#comprar">Quero o material completo</a></div>
   </div>
 </section>
 
@@ -394,9 +403,9 @@ h3{font-size:22px}
       <div class="bar"></div>
       <p>Exerço liderança cristã há mais de vinte anos. Sou formado em Teologia pela FACAD (CGADB) e em Filosofia, e idealizei o TEOLO<b>GUIA</b>, uma bússola para a fé no mundo atual.</p>
       <p>Nesse tempo eu vi muita gente começar com fogo e esfriar no meio do caminho. Não por falta de fé, mas por falta de alguém que mostrasse os primeiros passos. Escrevi o <i>Discipulado</i> para quem tem a missão de mostrar esses passos.</p>
-      <div class="social">
-        <a href="https://www.instagram.com/teologuiadalle/" target="_blank" rel="noopener">◉ Comunidade no Instagram</a>
-        <a href="https://youtu.be/GF8dMyokah8" target="_blank" rel="noopener">▶ Vídeo no YouTube</a>
+      <div class="segue">
+        <a class="seg ig" href="https://www.instagram.com/teologuiadalle/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>Seguir no Instagram</a>
+        <a class="seg wa" href="https://chat.whatsapp.com/IwqCbiWRSJJ3cQYjwYkRJU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Entrar no grupo TEOLOGUIA</a>
       </div>
     </div>
   </div>
@@ -435,7 +444,7 @@ h3{font-size:22px}
           <li>Certificado de conclusão com QR Code</li>
           <li>Garantia incondicional de 7 dias</li>
         </ul>
-        <div class="price">
+        <div class="price" id="comprar">
           <div class="de">De R$ 97,00</div>
           <div>por apenas</div>
           <div class="por"><small>R$</small>77</div>
@@ -495,10 +504,10 @@ h3{font-size:22px}
     <div class="bar"></div>
     <p class="lead">E na sua igreja: formando discípulos… ou só contando conversões?</p>
     <a class="btn cta checkout" href="https://pay.hotmart.com/W108313122V" style="margin-top:14px">Quero formar discípulos<small>De R$ 97 por R$ 77 · Garantia de 7 dias</small></a>
-    <div class="social center-s">
-      <a href="https://www.instagram.com/teologuiadalle/" target="_blank" rel="noopener">◉ Siga a comunidade no Instagram</a>
-      <a href="https://youtu.be/GF8dMyokah8" target="_blank" rel="noopener">▶ Assista no YouTube</a>
-    </div>
+    <div class="segue center-s">
+        <a class="seg ig" href="https://www.instagram.com/teologuiadalle/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>Seguir no Instagram</a>
+        <a class="seg wa" href="https://chat.whatsapp.com/IwqCbiWRSJJ3cQYjwYkRJU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Entrar no grupo TEOLOGUIA</a>
+      </div>
   </div>
 </section>
 
