@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curso Discipulado — formando discípulos na sua igreja | TEOLOGUIA</title>
+<meta name="description" content="Para pastores, líderes, discipuladores e professores: 13 lições em sequência, guia do professor, slides e videoaulas para formar discípulos na sua igreja.">
+<meta property="og:title" content="Curso Discipulado — 13 Lições Fundamentais da Fé">
+<meta property="og:description" content="A sua igreja está formando discípulos ou só contando conversões? 13 lições, guia do professor e slides prontos.">
+<meta property="og:image" content="https://jonathaslsilva-byte.github.io/discipulado/img/og.jpg">
+<meta property="og:url" content="https://jonathaslsilva-byte.github.io/discipulado/">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#031B2D;--navy2:#0A2C4A;--gold:#C9A24A;--gold2:#E0B85A;--cream:#F3EDE1;--ink:#1E2A36;--red:#C4553D}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 18px/1.6 Georgia,Georgia,serif;color:var(--ink);background:var(--cream)}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Montserrat,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,6vw,54px)}
+h3{font-size:26px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.dark{background:var(--navy);color:var(--cream)}
+.dark2{background:radial-gradient(ellipse at 70% 30%,#0D3150 0%,var(--navy) 65%);color:var(--cream)}
+.kick{font:700 15px Montserrat,sans-serif;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.dark .kick,.dark2 .kick{color:var(--gold2)}
+.bar{width:80px;height:6px;background:var(--gold);margin:18px 0 26px}
+.center{text-align:center}.center .bar{margin-left:auto;margin-right:auto}
+.lead{font-size:20px;max-width:720px}
+.center .lead{margin-left:auto;margin-right:auto}
+.gold{color:var(--gold2)}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font:700 20px Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:20px 38px;border-radius:6px;box-shadow:0 10px 24px rgba(201,162,74,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn small{display:block;font:500 13px Montserrat;letter-spacing:1px;opacity:.8;margin-top:2px}
+.safe{font:500 14px Montserrat,sans-serif;letter-spacing:1px;margin-top:14px;opacity:.85}
+
+/* topo */
+header{background:var(--navy);padding:14px 0;border-bottom:1px solid rgba(201,162,74,.25)}
+header img{height:38px}
+.hero{padding:56px 0 70px}
+.hero-grid{display:grid;gap:40px;align-items:center}
+.hero h1{font-size:clamp(42px,8vw,76px)}
+.hero h1 span{color:var(--gold2)}
+.hero .sub{font-size:20px;margin:22px 0 30px;max-width:560px}
+.video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.5);border:2px solid rgba(201,162,74,.6);background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{font:500 14px Montserrat;letter-spacing:1px;border:1px solid rgba(243,237,225,.35);border-radius:30px;padding:6px 14px}
+
+/* dor */
+.pains{display:grid;gap:18px;margin-top:34px}
+.pain{background:#fff;border-left:5px solid var(--red);padding:20px 22px;border-radius:4px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.pain b{font-family:Montserrat;font-weight:700;letter-spacing:.5px}
+.turn{margin-top:40px;font:400 clamp(26px,4.5vw,38px)/1.15 Montserrat;text-transform:uppercase;color:var(--navy)}
+.turn span{color:var(--gold)}
+
+/* entregáveis */
+.stack{display:grid;gap:22px;margin-top:40px}
+.item{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;background:rgba(255,255,255,.04);border:1px solid rgba(201,162,74,.3);border-radius:10px;padding:18px}
+.item img{border-radius:6px;box-shadow:0 8px 18px rgba(0,0,0,.4)}
+.item h3{color:var(--gold2);font-size:24px;margin-bottom:6px}
+.item p{margin:0;font-size:16px;opacity:.92}
+.tag{display:inline-block;font:700 12px Montserrat;letter-spacing:2px;background:var(--gold);color:var(--navy);padding:3px 10px;border-radius:3px;margin-bottom:8px}
+
+/* lições */
+.mods{display:grid;gap:22px;margin-top:40px}
+.mod{background:#fff;border-radius:10px;padding:24px;box-shadow:0 6px 20px rgba(0,0,0,.06);border-top:5px solid var(--gold)}
+.mod .n{font:700 14px Montserrat;letter-spacing:4px;color:var(--gold)}
+.mod h3{color:var(--navy);margin:4px 0 14px}
+.mod ol{margin:0;padding:0;list-style:none}
+.mod li{padding:8px 0;border-top:1px dashed #d9cfbd;display:flex;gap:12px}
+.mod li b{font-family:Montserrat;color:var(--gold);min-width:26px}
+
+/* amostras */
+.peek{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 22px;margin-top:34px}
+.peek figure{margin:0;flex:0 0 240px;scroll-snap-align:start}
+.peek figure.w{flex-basis:380px}
+.peek img{border-radius:6px;box-shadow:0 12px 26px rgba(0,0,0,.35)}
+.peek figcaption{font:500 14px Montserrat;letter-spacing:1px;margin-top:10px;opacity:.85}
+.hint{font:500 13px Montserrat;letter-spacing:2px;opacity:.6}
+
+/* para quem */
+.two{display:grid;gap:22px;margin-top:36px}
+.box{background:#fff;border-radius:10px;padding:26px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+.box h3{font-size:24px;margin-bottom:12px}
+.box ul{margin:0;padding:0;list-style:none}
+.box li{padding:7px 0 7px 30px;position:relative}
+.yes li::before{content:"✓";position:absolute;left:0;color:#2E8B57;font-weight:700}
+.no li::before{content:"✕";position:absolute;left:0;color:var(--red);font-weight:700}
+
+/* autor */
+.author{display:grid;gap:34px;align-items:center}
+.author img{max-width:320px;margin:0 auto;border-bottom:6px solid var(--gold)}
+.author h2 span{display:block;font:500 16px Montserrat;letter-spacing:3px;color:var(--gold2);text-transform:uppercase;margin-top:10px}
+
+/* depoimento */
+.quote{max-width:760px;margin:30px auto 0;background:#fff;border-radius:12px;padding:34px 30px;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.quote::before{content:"“";position:absolute;top:-30px;left:24px;font:120px/1 Georgia;color:var(--gold)}
+.quote p{font-style:italic;font-size:20px;margin:0 0 16px}
+.quote cite{font:700 16px Montserrat;letter-spacing:1px;font-style:normal;color:var(--navy)}
+.quote cite span{display:block;font-weight:500;font-size:14px;opacity:.7}
+
+/* oferta */
+.offer{max-width:620px;margin:36px auto 0;background:#fff;color:var(--ink);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);border:3px solid var(--gold)}
+.offer .top{background:var(--gold);color:var(--navy);font:700 16px Montserrat;letter-spacing:3px;padding:12px;text-align:center;text-transform:uppercase}
+.offer .in{padding:30px 28px 34px}
+.offer ul{list-style:none;margin:0 0 24px;padding:0}
+.offer li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid #eee5d4}
+.offer li::before{content:"✓";position:absolute;left:4px;color:var(--gold);font-weight:700}
+.price{text-align:center}
+.price .de{font:500 20px Montserrat;opacity:.6;text-decoration:line-through}
+.price .por{font:400 76px/1 Montserrat;color:var(--navy);margin:6px 0}
+.price .por small{font-size:34px;vertical-align:28px;margin-right:4px}
+.price .par{font:500 17px Montserrat;letter-spacing:1px;opacity:.8;margin-bottom:22px}
+.offer .btn{display:block;text-align:center}
+.pay{font:500 13px Montserrat;letter-spacing:1px;text-align:center;opacity:.65;margin-top:14px}
+
+/* garantia */
+.guar{display:grid;gap:26px;align-items:center;max-width:860px;margin:0 auto}
+.seal{width:170px;height:170px;border-radius:50%;margin:0 auto;background:var(--navy);color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;border:6px double var(--gold);text-align:center}
+.seal b{font:400 64px/1 Montserrat;color:var(--gold2)}
+.seal span{font:700 14px Montserrat;letter-spacing:3px}
+
+/* igrejas */
+.church{display:grid;gap:30px;align-items:center}
+.church .btn{background:transparent;color:var(--gold2);border:2px solid var(--gold);box-shadow:none}
+
+/* faq */
+details{background:#fff;border-radius:8px;margin-top:12px;box-shadow:0 3px 10px rgba(0,0,0,.05)}
+summary{cursor:pointer;padding:20px 24px;font:700 18px Montserrat;letter-spacing:.5px;color:var(--navy);list-style:none;position:relative;padding-right:50px}
+summary::after{content:"+";position:absolute;right:22px;top:14px;font-size:28px;color:var(--gold)}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 24px 22px}
+
+footer{background:#020F1A;color:rgba(243,237,225,.6);font:500 14px Montserrat;letter-spacing:1px;text-align:center;padding:34px 20px}
+footer img{height:44px;margin:0 auto 14px}
+
+/* barra fixa no celular */
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--navy);padding:10px 14px;display:flex;align-items:center;gap:12px;justify-content:space-between;box-shadow:0 -6px 20px rgba(0,0,0,.3);transform:translateY(110%);transition:transform .3s;z-index:9}
+.sticky.on{transform:none}
+.sticky div{color:var(--cream);font:500 14px Montserrat;line-height:1.2}
+.sticky div b{font:400 24px Montserrat;color:var(--gold2)}
+.sticky .btn{padding:12px 18px;font-size:16px}
+
+@media(min-width:860px){
+  .hero-grid{grid-template-columns:1fr 1.05fr}
+  .pains{grid-template-columns:1fr 1fr}
+  .stack{grid-template-columns:1fr 1fr}
+  .item{grid-template-columns:150px 1fr}
+  .mods{grid-template-columns:repeat(3,1fr)}
+  .mods .mod:nth-child(4){grid-column:1/2}
+  .two{grid-template-columns:1fr 1fr}
+  .author{grid-template-columns:320px 1fr}
+  .guar{grid-template-columns:200px 1fr}
+  .church{grid-template-columns:1.2fr 1fr}
+  .sticky{display:none}
+}
+.vcap{font:500 14px Montserrat;letter-spacing:1px;margin-top:12px;opacity:.85}
+.vcap a,.social a,footer a{color:var(--gold2)}
+.verse{max-width:760px;margin:34px auto 0;padding:26px 30px;background:#F3EDE1;color:var(--navy);border-radius:6px;font:italic 20px/1.5 Georgia;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.verse span{display:block;font:700 14px Montserrat;letter-spacing:3px;font-style:normal;color:var(--gold);margin-top:10px}
+.vs{display:grid;gap:18px;margin-top:34px}
+.vs>div{border-radius:10px;padding:24px}
+.vs-a{border:1px solid rgba(196,85,61,.6);background:rgba(196,85,61,.08)}
+.vs-a h3{color:#E07A62}
+.vs-b{border:1px solid var(--gold);background:rgba(201,162,74,.1)}
+.vs-b h3{color:var(--gold2)}
+.vs p{margin:8px 0 0;font-size:16px;opacity:.9}
+.stack.light .item{background:#fff;border-color:#e6dcc8;color:var(--ink)}
+.stack.light .item h3{color:var(--navy)}
+.stack.light .item img{box-shadow:0 8px 18px rgba(0,0,0,.15)}
+.dark2 .mod{color:var(--ink)}
+.social{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.social a{font:700 15px Montserrat;letter-spacing:1px;text-decoration:none;border:1px solid var(--gold);border-radius:30px;padding:10px 18px}
+.center-s{justify-content:center;margin-top:30px}
+footer a{text-decoration:none}
+@media(min-width:860px){.vs{grid-template-columns:1fr 1fr}}
+/* regra 60-30-10: marinho 60 (principal) · creme 30 (secundária) · dourado 10 (impacto: CTA, destaque, preço, selo) */
+.kick{color:rgba(3,27,45,.55)}
+.dark .kick,.dark2 .kick{color:rgba(243,237,225,.6)}
+.offer .top,.seal span{color:inherit}
+.pain{border-left-color:var(--navy)}
+.vs-a{border-color:rgba(243,237,225,.25);background:rgba(255,255,255,.03)}
+.vs-a h3{color:rgba(243,237,225,.75)}
+.tag{background:var(--navy);color:var(--cream)}
+.mod{border-top-color:var(--navy)}
+.mod .n{color:rgba(3,27,45,.55)}
+.mod li b{color:rgba(3,27,45,.45)}
+.yes li::before,.no li::before{color:var(--navy)}
+.no li::before{opacity:.45}
+summary::after{color:var(--navy)}
+.quote::before{color:var(--navy);opacity:.18}
+.verse span{color:rgba(3,27,45,.55)}
+.church .btn{color:var(--cream);border-color:rgba(243,237,225,.6)}
+.social a{color:var(--cream);border-color:rgba(243,237,225,.35)}
+.vcap a,footer a{color:var(--cream)}
+/* creme 60 · marinho 30 · dourado 10 */
+.soft{background:#E9E0CF}
+.soft .btn{color:var(--navy);border-color:var(--navy)}
+.soft .social a{color:var(--navy);border-color:rgba(3,27,45,.35)}
+.soft h2 span{color:#9A7428}
+.mod{border:1px solid #e6dcc8;border-top:5px solid var(--navy)}
+.vs-b{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.vs-b h3{color:var(--navy)}.vs-b .kick{color:rgba(3,27,45,.65)}
+.seal{background:var(--gold);color:var(--navy);border-color:var(--navy)}
+.seal b{color:var(--navy)}
+.hero h1 span,.dark2 h2 .gold{color:var(--gold2)}
+.offer{border-width:5px}
+.price .por{color:var(--navy)}
+.price .por small{color:var(--gold)}
+.sticky{border-top:3px solid var(--gold)}
+/* fontes da marca: Montserrat (títulos, rótulos, botões) + Georgia (texto) */
+body{font-family:Georgia,'Times New Roman',serif}
+h1,h2,h3,.btn,.kick,.tag,.chips span,.n,.top,.seal,.de,.por,.par,.pay,.hint,figcaption,cite,summary,.vcap,.social a,.sticky,footer,.mod li b{font-family:Montserrat,Arial,sans-serif!important}
+h1,h2{font-weight:900!important;letter-spacing:-.5px;text-transform:none}
+h1{line-height:1.08}
+h2{line-height:1.15}
+h3{font-weight:800!important;text-transform:none}
+.kick,.tag,.btn,.top{font-weight:700!important}
+.price .por{font-weight:900!important}
+.hero h1{font-size:clamp(34px,5.4vw,56px)}
+h2{font-size:clamp(28px,4.4vw,44px)}
+h3{font-size:22px}
+.btn{font-size:17px;letter-spacing:1px}
+.turn{font-weight:800;text-transform:none}
+</style>
+</head>
+<body>
+
+<header><div class="wrap"><img src="img/logo-branco.png" alt="TEOLOGUIA"></div></header>
+
+<!-- 1. TOPO: o problema -->
+<section class="hero dark2">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kick">Para pastores, líderes, discipuladores e professores</div>
+      <h1>A sua igreja está formando discípulos… <span>ou só contando conversões?</span></h1>
+      <p class="sub">O curso <b>Discipulado</b> entrega o caminho pronto para você conduzir o novo convertido do primeiro passo até a firmeza na fé: <b>13 lições em sequência</b>, videoaulas, <b>guia do professor e slides de cada aula</b>.</p>
+      <a class="btn cta" href="#oferta">Quero formar discípulos<small>Acesso imediato · Garantia de 7 dias</small></a>
+      <div class="chips"><span>13 lições</span><span>Guia do Professor</span><span>Slides prontos</span><span>Videoaulas</span><span>Uso na igreja</span></div>
+    </div>
+    <div>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/GF8dMyokah8?rel=0" title="Apresentação do curso Discipulado" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <p class="vcap">▶ Assista à apresentação do curso · <a href="https://youtu.be/GF8dMyokah8" target="_blank" rel="noopener">abrir no YouTube</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. A DOR -->
+<section>
+  <div class="wrap">
+    <div class="kick">O que acontece na maioria das igrejas</div>
+    <h2>Levantou a mão no domingo. Sumiu em três meses.</h2>
+    <div class="bar"></div>
+    <p class="lead">Contar conversões é comemorar o domingo. Alguém levanta a mão, ganha um abraço na porta… e na segunda-feira ninguém sabe o nome dele.</p>
+    <div class="pains">
+      <div class="pain"><b>O novo convertido fica sem caminho.</b> Ninguém explica o que aconteceu na conversão, por que se batizar, como orar, como ler a Bíblia. Ele esfria sozinho.</div>
+      <div class="pain"><b>Quem ensina vive improvisando.</b> Sem material e sem roteiro, cada semana vira um assunto diferente, preparado na correria de sábado à noite.</div>
+      <div class="pain"><b>Cada um ensina de um jeito.</b> O professor da classe, o líder de célula e o discipulador dão respostas diferentes para a mesma dúvida.</div>
+      <div class="pain"><b>O culto acontece, mas a igreja não cresce.</b> A porta da frente está aberta e a dos fundos também. A igreja vive recomeçando do zero.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. O CAMINHO -->
+<section class="dark">
+  <div class="wrap">
+    <div class="center">
+      <div class="kick">O caminho</div>
+      <h2>Formar discípulos é pensar no próximo ano</h2>
+      <div class="bar"></div>
+      <p class="lead">Lições em sequência, alguém que ensina e alguém que acompanha. Um irmão maduro caminhando junto com o novo convertido, semana após semana.</p>
+    </div>
+    <blockquote class="verse">"E o que de mim, entre muitas testemunhas, ouviste, confia-o a homens fiéis, que sejam idôneos para também ensinarem os outros."<span>2 TIMÓTEO 2.2</span></blockquote>
+    <div class="vs">
+      <div class="vs-a"><div class="kick">Quem só conta conversões</div><h3>Recomeça do zero</h3><p>Todo ano a mesma luta: gente que chega, gente que some, e ninguém pronto para ensinar a próxima turma.</p></div>
+      <div class="vs-b"><div class="kick">Quem forma discípulos</div><h3>Constrói os próximos 10 anos</h3><p>Quem foi discipulado hoje é quem vai discipular amanhã. A igreja cresce por dentro, não só na porta.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. O QUE VEM -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="kick">O curso Discipulado</div>
+      <h2>Tudo pronto para você ensinar</h2>
+      <div class="bar"></div>
+      <p class="lead">Você chega na aula preparado, e o novo convertido sabe onde está e para onde vai.</p>
+    </div>
+    <div class="stack light">
+      <div class="item"><img src="img/guia.jpg" alt="Guia do Professor"><div><span class="tag">PARA QUEM ENSINA</span><h3>13 Guias do Professor</h3><p>Um por lição: comentário, plano de aula, dinâmicas e respostas às dúvidas mais comuns da turma. A aula pronta, sem improviso.</p></div></div>
+      <div class="item"><img src="img/slide1.jpg" alt="Slides"><div><span class="tag">PARA QUEM ENSINA</span><h3>Slides de cada aula</h3><p>Na mesma ordem da revista e das videoaulas, para projetar na classe, na célula ou no discipulado.</p></div></div>
+      <div class="item"><img src="img/capa.png" alt="Revista Discipulado"><div><span class="tag">PARA A TURMA</span><h3>Revista com as 13 lições</h3><p>56 páginas ilustradas: leitura bíblica, três tópicos com exemplos das Escrituras, diagrama, conclusão e frase para guardar.</p></div></div>
+      <div class="item"><img src="img/aula01.jpg" alt="Videoaula"><div><span class="tag">PARA OS DOIS</span><h3>13 videoaulas</h3><p>Uma aula por lição, tópico por tópico, com a aplicação no final. Serve para você se preparar e para reforçar com quem está começando.</p></div></div>
+      <div class="item"><img src="img/aula08.jpg" alt="Uso na igreja"><div><span class="tag">IGREJA</span><h3>Autorização para usar na igreja</h3><p>Ensine o conteúdo e projete os slides na sua igreja, classe ou célula.</p></div></div>
+      <div class="item"><img src="img/certificado.jpg" alt="Certificado"><div><span class="tag">CONCLUSÃO</span><h3>Certificado</h3><p>Certificado de conclusão do curso, com validação por QR Code.</p></div></div>
+    </div>
+    <div class="center" style="margin-top:44px"><a class="btn cta" href="#oferta">Quero o material completo</a></div>
+  </div>
+</section>
+
+<!-- 5. LIÇÕES -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="kick">13 lições em sequência</div>
+      <h2>Do Éden à perseverança</h2>
+      <div class="bar"></div>
+      <p class="lead">A ordem certa para conduzir quem está começando, sem perder a profundidade da Palavra.</p>
+    </div>
+    <div class="mods">
+      <div class="mod"><div class="n">MÓDULO 1</div><h3>A Salvação</h3><ol>
+        <li><b>01</b>Onde tudo começou a dar errado</li>
+        <li><b>02</b>Quando a vida inteira muda de dono</li>
+        <li><b>03</b>Quem realmente manda na sua vida</li></ol></div>
+      <div class="mod"><div class="n">MÓDULO 2</div><h3>As Ordenanças</h3><ol>
+        <li><b>04</b>O mergulho que anuncia uma nova vida</li>
+        <li><b>05</b>A mesa que nos lembra quem somos</li></ol></div>
+      <div class="mod"><div class="n">MÓDULO 3</div><h3>Crescendo na Fé</h3><ol>
+        <li><b>06</b>Ninguém nasce pronto</li>
+        <li><b>07</b>O livro que sustenta a vida</li>
+        <li><b>08</b>A conversa que move o céu</li>
+        <li><b>09</b>O encontro que ninguém pode ter por você</li></ol></div>
+      <div class="mod"><div class="n">MÓDULO 4</div><h3>A Vida na Igreja</h3><ol>
+        <li><b>10</b>Chamados para servir, não para ser servidos</li>
+        <li><b>11</b>Adorar é devolver a Deus o que é dele</li></ol></div>
+      <div class="mod"><div class="n">MÓDULO 5</div><h3>Firmes até o Fim</h3><ol>
+        <li><b>12</b>Livres de toda escravidão</li>
+        <li><b>13</b>Quando a caminhada fica difícil</li></ol></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. AMOSTRAS -->
+<section class="dark">
+  <div class="wrap">
+    <div class="kick">Veja por dentro</div>
+    <h2>Material de verdade, não apostila improvisada</h2>
+    <div class="bar"></div>
+    <p class="lead">Páginas reais da Lição 01, do Guia do Professor e dos slides:</p>
+    <div class="peek">
+      <figure><img src="img/guia.jpg" alt="Guia do Professor" loading="lazy"><figcaption>Guia do Professor</figcaption></figure>
+      <figure class="w"><img src="img/slide3.jpg" alt="Slide da lição" loading="lazy"><figcaption>Slides da aula</figcaption></figure>
+      <figure><img src="img/rev-p4.jpg" alt="Abertura da lição" loading="lazy"><figcaption>Abertura e texto base</figcaption></figure>
+      <figure><img src="img/rev-p5.jpg" alt="Diagrama" loading="lazy"><figcaption>Diagrama da lição</figcaption></figure>
+      <figure><img src="img/rev-p6.jpg" alt="Frase para guardar" loading="lazy"><figcaption>Frase para guardar</figcaption></figure>
+      <figure><img src="img/rev-p2.jpg" alt="Apresentação e sumário" loading="lazy"><figcaption>Apresentação e sumário</figcaption></figure>
+    </div>
+    <div class="hint">◂ ARRASTE PARA O LADO ▸</div>
+  </div>
+</section>
+
+<!-- 7. PARA QUEM -->
+<section>
+  <div class="wrap">
+    <div class="center"><div class="kick">Este curso é para você?</div><h2>Feito para quem cuida de gente</h2><div class="bar"></div></div>
+    <div class="two">
+      <div class="box yes"><h3>É para você se…</h3><ul>
+        <li>É pastor e quer um caminho único para integrar quem chega</li>
+        <li>Lidera célula ou ministério e recebe novos convertidos</li>
+        <li>Faz discipulado um a um e quer um roteiro seguro</li>
+        <li>Dá aula na classe de novos convertidos ou na EBD</li>
+        <li>Quer parar de improvisar e chegar na aula preparado</li></ul></div>
+      <div class="box no"><h3>Não é para você se…</h3><ul>
+        <li>Procura um curso de teologia acadêmica ou avançada</li>
+        <li>Quer debater controvérsias denominacionais</li>
+        <li>Não pretende acompanhar o novo convertido de perto</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. AUTOR + COMUNIDADE -->
+<section class="soft">
+  <div class="wrap author">
+    <img src="img/autor.png" alt="Jônathas Dalle" loading="lazy">
+    <div>
+      <div class="kick">Quem preparou o material</div>
+      <h2>Jônathas Dalle<span>Teólogo · Filósofo · Líder cristão</span></h2>
+      <div class="bar"></div>
+      <p>Exerço liderança cristã há mais de vinte anos. Sou formado em Teologia pela FACAD (CGADB) e em Filosofia, e idealizei o TEOLO<b>GUIA</b>, uma bússola para a fé no mundo atual.</p>
+      <p>Nesse tempo eu vi muita gente começar com fogo e esfriar no meio do caminho. Não por falta de fé, mas por falta de alguém que mostrasse os primeiros passos. Escrevi o <i>Discipulado</i> para quem tem a missão de mostrar esses passos.</p>
+      <div class="social">
+        <a href="https://www.instagram.com/teologuiadalle/" target="_blank" rel="noopener">◉ Comunidade no Instagram</a>
+        <a href="https://youtu.be/GF8dMyokah8" target="_blank" rel="noopener">▶ Vídeo no YouTube</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. DEPOIMENTO -->
+<section>
+  <div class="wrap center">
+    <div class="kick">Quem já leu</div>
+    <h2>O que dizem os pastores</h2>
+    <div class="bar"></div>
+    <div class="quote" style="text-align:left">
+      <p>Li sua lição 01. Achei muito clara e muito bíblica. A estrutura em 3 pontos ficou excelente para novos convertidos entenderem a queda e a redenção. Tá aprovadíssima, meu parecer é positivo.</p>
+      <cite>Pastora Elaine<span>sobre a Lição 01, "Onde tudo começou a dar errado"</span></cite>
+    </div>
+    <div class="quote" style="text-align:left;margin-top:46px">
+      <p>Abri, está muito boa. O que mais me chamou a atenção foi: "A tentação ataca primeiro lançando dúvida sobre a Palavra de Deus."</p>
+      <cite>Pastor Arthur Schiavo<span>Luxemburgo</span></cite>
+    </div>
+  </div>
+</section>
+
+<!-- 10. OFERTA -->
+<section class="dark2" id="oferta">
+  <div class="wrap">
+    <div class="center"><div class="kick">Comece a formar discípulos hoje</div><h2>Tudo o que você recebe</h2><div class="bar"></div></div>
+    <div class="offer">
+      <div class="top">Curso Discipulado · acesso completo</div>
+      <div class="in">
+        <ul>
+          <li>13 Guias do Professor com plano de aula e dinâmicas</li>
+          <li>Slides prontos de todas as aulas</li>
+          <li>Revista Discipulado em PDF (56 páginas, 13 lições)</li>
+          <li>13 videoaulas, uma para cada lição</li>
+          <li>Autorização para usar na sua igreja, classe ou célula</li>
+          <li>Certificado de conclusão com QR Code</li>
+          <li>Garantia incondicional de 7 dias</li>
+        </ul>
+        <div class="price">
+          <div class="de">De R$ 97,00</div>
+          <div>por apenas</div>
+          <div class="por"><small>R$</small>77</div>
+          <div class="par">à vista no Pix ou em até 4x no cartão</div>
+        </div>
+        <a class="btn cta checkout" href="https://pay.hotmart.com/W108313122V">Quero o curso Discipulado<small>Acesso imediato após a confirmação</small></a>
+        <div class="pay">Pagamento seguro pela Hotmart · Pix · Cartão · Boleto</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. GARANTIA -->
+<section>
+  <div class="wrap guar">
+    <div class="seal"><b>7</b><span>DIAS DE<br>GARANTIA</span></div>
+    <div>
+      <div class="kick">Risco zero</div>
+      <h2>Prepare a primeira aula. Se não servir, devolvemos.</h2>
+      <div class="bar"></div>
+      <p>Você tem 7 dias para abrir o guia, ver os slides, assistir às aulas e ler a revista. Se achar que não é para a sua igreja, peça o reembolso pela própria Hotmart, sem perguntas, e receba 100% do valor de volta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 12. IGREJAS -->
+<section class="soft">
+  <div class="wrap church">
+    <div>
+      <div class="kick">Revista na mão de cada aluno</div>
+      <h2>Kits impressos com o nome da sua igreja</h2>
+      <div class="bar"></div>
+      <p>Para a sua turma ter a revista em mãos, fazemos kits impressos com o <b class="gold">nome da sua igreja na capa</b>. Fale com a Cláudia e monte o kit da sua classe de novos convertidos.</p>
+      <a class="btn" href="https://wa.me/5521984254242?text=Ol%C3%A1%2C%20Cl%C3%A1udia!%20Quero%20saber%20dos%20kits%20da%20revista%20Discipulado%20para%20a%20minha%20igreja." target="_blank" rel="noopener">Falar com a Cláudia no WhatsApp</a>
+    </div>
+    <img src="img/capa.png" alt="Revista Discipulado impressa" style="max-width:300px;margin:0 auto;transform:rotate(4deg);box-shadow:0 20px 40px rgba(0,0,0,.5);border:3px solid var(--gold)" loading="lazy">
+  </div>
+</section>
+
+<!-- 13. FAQ -->
+<section>
+  <div class="wrap" style="max-width:820px">
+    <div class="center"><div class="kick">Dúvidas</div><h2>Perguntas frequentes</h2><div class="bar"></div></div>
+    <details><summary>Serve para qualquer igreja?</summary><p>Sim. O curso trata das verdades essenciais da fé cristã, com base nas Escrituras, sem entrar em controvérsias denominacionais. Serve para a classe de novos convertidos, a EBD, células e o discipulado um a um.</p></details>
+    <details><summary>Posso usar com a minha turma?</summary><p>Pode. Você tem autorização para ensinar o conteúdo e projetar os slides na sua igreja, classe ou célula. Para cada aluno ter a revista em mãos, há os kits impressos com o nome da igreja.</p></details>
+    <details><summary>Não tenho experiência dando aula. Consigo?</summary><p>Consegue. O Guia do Professor traz o plano da aula, as dinâmicas e as respostas às dúvidas mais comuns, e a videoaula de cada lição mostra como o assunto é conduzido.</p></details>
+    <details><summary>Quanto tempo dura cada lição?</summary><p>Cada videoaula tem entre 7 e 11 minutos, e a lição cabe num encontro semanal. Em 13 semanas, o novo convertido passa por todo o fundamento.</p></details>
+    <details><summary>Como recebo o acesso?</summary><p>Logo após a confirmação do pagamento, você recebe por e-mail o acesso à área de membros da Hotmart, com os guias, os slides, a revista e as videoaulas. No Pix e no cartão, a liberação é imediata.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se o curso não servir para a sua igreja, peça o reembolso pela Hotmart e receba 100% do valor de volta.</p></details>
+  </div>
+</section>
+
+<!-- 14. FECHAMENTO -->
+<section class="dark2 center">
+  <div class="wrap">
+    <h2>Quem só conta conversões recomeça do zero.<br><span class="gold">Quem forma discípulos constrói a igreja dos próximos dez anos.</span></h2>
+    <div class="bar"></div>
+    <p class="lead">E na sua igreja: formando discípulos… ou só contando conversões?</p>
+    <a class="btn cta checkout" href="https://pay.hotmart.com/W108313122V" style="margin-top:14px">Quero formar discípulos<small>De R$ 97 por R$ 77 · Garantia de 7 dias</small></a>
+    <div class="social center-s">
+      <a href="https://www.instagram.com/teologuiadalle/" target="_blank" rel="noopener">◉ Siga a comunidade no Instagram</a>
+      <a href="https://youtu.be/GF8dMyokah8" target="_blank" rel="noopener">▶ Assista no YouTube</a>
+    </div>
+  </div>
+</section>
+
+<footer><img src="img/logo-branco.png" alt="TEOLOGUIA">TEOLOGUIA · Fé • Pensamento • Direção<br><a href="https://www.instagram.com/teologuiadalle/" target="_blank" rel="noopener">Instagram</a> · <a href="https://youtu.be/GF8dMyokah8" target="_blank" rel="noopener">YouTube</a><br>© 2026 Jônathas Dalle · Pagamento processado pela Hotmart</footer>
+
+<div class="sticky" id="sticky"><div>Curso Discipulado<br><b>R$ 77</b> <span style="text-decoration:line-through;opacity:.6">R$ 97</span></div><a class="btn checkout" href="https://pay.hotmart.com/W108313122V">Quero o curso</a></div>
+
+<script>
+// link do checkout da Hotmart (pay.hotmart.com/...) — troque aqui
+const CHECKOUT = "https://pay.hotmart.com/W108313122V";
+document.querySelectorAll('a.checkout').forEach(a => a.href = CHECKOUT);
+const s = document.getElementById('sticky'), of = document.getElementById('oferta');
+addEventListener('scroll', () => {
+  const r = of.getBoundingClientRect();
+  s.classList.toggle('on', scrollY > 600 && (r.top > innerHeight || r.bottom < 0));
+}, {passive: true});
+</script>
+</body>
+</html>
