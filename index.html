@@ -227,6 +227,11 @@ h2{font-size:clamp(28px,4.4vw,44px)}
 h3{font-size:22px}
 .btn{font-size:17px;letter-spacing:1px}
 .turn{font-weight:800;text-transform:none}
+.video.play{display:block;width:100%;padding:0;cursor:pointer}
+.video.play img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.video .pbtn{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--gold);box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform .15s}
+.video .pbtn::after{content:"";position:absolute;left:30px;top:22px;border-left:24px solid var(--navy);border-top:16px solid transparent;border-bottom:16px solid transparent}
+.video.play:hover .pbtn{transform:scale(1.08)}
 </style>
 </head>
 <body>
@@ -244,7 +249,7 @@ h3{font-size:22px}
       <div class="chips"><span>13 lições</span><span>Guia do Professor</span><span>Slides prontos</span><span>Videoaulas</span><span>Uso na igreja</span></div>
     </div>
     <div>
-      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/GF8dMyokah8?rel=0" title="Apresentação do curso Discipulado" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <button class="video play" id="video" aria-label="Assistir à apresentação do curso"><img src="img/capa-video.jpg" alt="Apresentação do curso Discipulado"><span class="pbtn"></span></button>
       <p class="vcap">▶ Assista à apresentação do curso · <a href="https://youtu.be/GF8dMyokah8" target="_blank" rel="noopener">abrir no YouTube</a></p>
     </div>
   </div>
@@ -498,6 +503,7 @@ h3{font-size:22px}
 
 <script>
 // link do checkout da Hotmart (pay.hotmart.com/...) — troque aqui
+document.getElementById('video').addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/GF8dMyokah8?rel=0&autoplay=1';f.title='Apresentação do curso Discipulado';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;this.replaceWith(Object.assign(document.createElement('div'),{className:'video'}));document.querySelector('.hero .video').appendChild(f);});
 const CHECKOUT = "https://pay.hotmart.com/W108313122V";
 document.querySelectorAll('a.checkout').forEach(a => a.href = CHECKOUT);
 const s = document.getElementById('sticky'), of = document.getElementById('oferta');
