@@ -463,7 +463,7 @@ fbq('track','ViewContent',{content_name:'Curso Discipulado',value:77,currency:'B
           <div class="por"><small>R$</small>77</div>
           <div class="par">à vista no Pix ou em até 4x no cartão</div>
         </div>
-        <a class="btn cta checkout" href="https://pay.hotmart.com/W108313122V">Quero o curso Discipulado<small>Acesso imediato após a confirmação</small></a>
+        <a class="btn cta checkout" href="https://pay.hotmart.com/W108313122V?off=h8n9zc9b">Quero o curso Discipulado<small>Acesso imediato após a confirmação</small></a>
         <div class="pay">Pagamento seguro pela Hotmart · Pix · Cartão · Boleto</div>
       </div>
     </div>
@@ -516,7 +516,7 @@ fbq('track','ViewContent',{content_name:'Curso Discipulado',value:77,currency:'B
     <h2>Quem só conta conversões recomeça do zero.<br><span class="gold">Quem forma discípulos constrói a igreja dos próximos dez anos.</span></h2>
     <div class="bar"></div>
     <p class="lead">E na sua igreja: formando discípulos… ou só contando conversões?</p>
-    <a class="btn cta checkout" href="https://pay.hotmart.com/W108313122V" style="margin-top:14px">Quero formar discípulos<small>De R$ 97 por R$ 77 · Garantia de 7 dias</small></a>
+    <a class="btn cta checkout" href="https://pay.hotmart.com/W108313122V?off=h8n9zc9b" style="margin-top:14px">Quero formar discípulos<small>De R$ 97 por R$ 77 · Garantia de 7 dias</small></a>
     <div class="segue center-s">
         <a class="seg ig" href="https://www.instagram.com/teologuiadalle/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>Seguir no Instagram</a>
         <a class="seg wa" href="https://chat.whatsapp.com/IwqCbiWRSJJ3cQYjwYkRJU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Entrar no grupo TEOLOGUIA</a>
@@ -526,15 +526,15 @@ fbq('track','ViewContent',{content_name:'Curso Discipulado',value:77,currency:'B
 
 <footer><img src="img/logo-branco.png" alt="TEOLOGUIA">TEOLOGUIA · Fé • Pensamento • Direção<br><a href="https://www.instagram.com/teologuiadalle/" target="_blank" rel="noopener">Instagram</a> · <a href="https://youtu.be/GF8dMyokah8" target="_blank" rel="noopener">YouTube</a><br>© 2026 Jônathas Dalle · Pagamento processado pela Hotmart</footer>
 
-<div class="sticky" id="sticky"><div>Curso Discipulado<br><b>R$ 77</b> <span style="text-decoration:line-through;opacity:.6">R$ 97</span></div><a class="btn checkout" href="https://pay.hotmart.com/W108313122V">Quero o curso</a></div>
+<div class="sticky" id="sticky"><div>Curso Discipulado<br><b>R$ 77</b> <span style="text-decoration:line-through;opacity:.6">R$ 97</span></div><a class="btn checkout" href="https://pay.hotmart.com/W108313122V?off=h8n9zc9b">Quero o curso</a></div>
 
 <script>
 // link do checkout da Hotmart (pay.hotmart.com/...) — troque aqui
 document.getElementById('video').addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/GF8dMyokah8?rel=0&autoplay=1';f.title='Apresentação do curso Discipulado';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;this.replaceWith(Object.assign(document.createElement('div'),{className:'video'}));document.querySelector('.hero .video').appendChild(f);});
-const CHECKOUT = "https://pay.hotmart.com/W108313122V";
+const CHECKOUT = "https://pay.hotmart.com/W108313122V?off=h8n9zc9b";
 // repassa as marcações do anúncio (src, sck, utm_*, fbclid) para o checkout da Hotmart
 const QS = location.search.substring(1);
-document.querySelectorAll('a[href*="pay.hotmart.com"], a.checkout').forEach(a => a.href = CHECKOUT + (QS ? '?' + QS : ''));
+document.querySelectorAll('a[href*="pay.hotmart.com"], a.checkout').forEach(a => a.href = CHECKOUT + (QS ? '&' + QS : ''));
 const s = document.getElementById('sticky'), of = document.getElementById('oferta');
 addEventListener('scroll', () => {
   const r = of.getBoundingClientRect();
