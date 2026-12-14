@@ -247,6 +247,19 @@ h3{font-size:22px}
 #comprar{scroll-margin-top:24px}
 @media(max-width:600px){.segue{flex-direction:column;align-items:stretch}.seg{justify-content:center}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1144030601415402');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Curso Discipulado',value:77,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1144030601415402&ev=PageView&noscript=1"/></noscript>
+<!-- Fim Meta Pixel -->
 </head>
 <body>
 
@@ -519,7 +532,9 @@ h3{font-size:22px}
 // link do checkout da Hotmart (pay.hotmart.com/...) — troque aqui
 document.getElementById('video').addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/GF8dMyokah8?rel=0&autoplay=1';f.title='Apresentação do curso Discipulado';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;this.replaceWith(Object.assign(document.createElement('div'),{className:'video'}));document.querySelector('.hero .video').appendChild(f);});
 const CHECKOUT = "https://pay.hotmart.com/W108313122V";
-document.querySelectorAll('a.checkout').forEach(a => a.href = CHECKOUT);
+// repassa as marcações do anúncio (src, sck, utm_*, fbclid) para o checkout da Hotmart
+const QS = location.search.substring(1);
+document.querySelectorAll('a[href*="pay.hotmart.com"], a.checkout').forEach(a => a.href = CHECKOUT + (QS ? '?' + QS : ''));
 const s = document.getElementById('sticky'), of = document.getElementById('oferta');
 addEventListener('scroll', () => {
   const r = of.getBoundingClientRect();
